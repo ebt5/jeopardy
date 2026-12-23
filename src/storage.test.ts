@@ -292,6 +292,43 @@ async function runTests() {
     );
   });
 
+  await test('Christmas 2026 preset loads with NORTH POLE Daily Double and poinsettia', () => {
+    const christmas = storage.PRESET_BOARDS.find((b) => b.slug === 'christmas');
+    assert(christmas, 'christmas preset must exist');
+    assertEquals(christmas.id, 'preset-christmas-2026');
+    assertEquals(christmas.name, 'Christmas 2026');
+    assertEquals(christmas.finalJeopardy.category, 'CHRISTMAS BOTANY');
+    assertEquals(christmas.finalJeopardy.question, 'What is a poinsettia?');
+    const northPole600 = christmas.categories
+      .find((c) => c.name === 'NORTH POLE')
+      ?.clues.find((c) => c.value === 600);
+    assertEquals(northPole600?.dailyDouble, true);
+    assertEquals(northPole600?.question, 'What is once?');
+    assertEquals(
+      christmas.categories
+        .find((c) => c.name === 'CAROLS & HOLIDAY SONGS')
+        ?.clues.find((c) => c.value === 1000)?.question,
+      'What is "Far, Far Away on Judea\'s Plains"?',
+    );
+  });
+
+  await test('presetConfigFromUrl(?board=christmas) returns Christmas 2026', () => {
+    (
+      globalThis as unknown as { window: { location: { search: string } } }
+    ).window.location.search = '?board=christmas';
+    const base = storage.loadGameConfig();
+    const fromUrl = storage.presetConfigFromUrl(base);
+    assert(fromUrl, 'should resolve christmas slug');
+    assertEquals(fromUrl.boardName, 'Christmas 2026');
+    assertEquals(fromUrl.finalJeopardy.question, 'What is a poinsettia?');
+    assertEquals(
+      fromUrl.categories
+        .find((c) => c.name === 'NORTH POLE')
+        ?.clues.find((c) => c.value === 600)?.dailyDouble,
+      true,
+    );
+  });
+
   console.log(`\n${passed} passed, ${failed} failed`);
   if (failed > 0) process.exit(1);
 }
