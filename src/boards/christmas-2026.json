@@ -1,0 +1,251 @@
+{
+  "name": "Christmas 2026",
+  "savedAt": "2026-12-23T14:10:00-07:00",
+  "categories": [
+    {
+      "name": "HOLIDAY MOVIES",
+      "clues": [
+        {
+          "value": 200,
+          "answer": "In this 1990 comedy, 8-year-old Kevin McCallister defends his house from the Wet Bandits after his family flies to Paris without him",
+          "question": "What is Home Alone?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
+          "answer": "Buddy, a human raised by Santa's elves, heads to New York City to find his real dad in this 2003 Will Ferrell hit",
+          "question": "What is Elf?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "answer": "This 1988 Bruce Willis action movie set at Nakatomi Plaza on Christmas Eve has sparked decades of debate over whether it counts as a Christmas film",
+          "question": "What is Die Hard?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "answer": "In National Lampoon's Christmas Vacation, Clark Griswold expects a big bonus for a swimming pool, only to get a one-year membership in this club instead",
+          "question": "What is the Jelly of the Month Club?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "answer": "Before It's a Wonderful Life, Jimmy Stewart starred in this 1940 holiday rom-com set in a Budapest gift shop, later loosely remade as You've Got Mail",
+          "question": "What is The Shop Around the Corner?",
+          "played": false,
+          "dailyDouble": false
+        }
+      ]
+    },
+    {
+      "name": "NORTH POLE",
+      "clues": [
+        {
+          "value": 200,
+          "answer": "Standing at the geographic North Pole, every single direction you walk points this way",
+          "question": "What is south?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
+          "answer": "Unlike the South Pole, the North Pole doesn't sit on solid land; it floats on shifting sea ice over this ocean",
+          "question": "What is the Arctic Ocean?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "answer": "At the geographic North Pole, the sun rises just this many times each year",
+          "question": "What is once?",
+          "played": false,
+          "dailyDouble": true
+        },
+        {
+          "value": 800,
+          "answer": "In 1909, this American explorer famously claimed to be the first to reach the geographic North Pole, though historians still debate the claim",
+          "question": "Who is Robert Peary?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "answer": "In August 1958, this nuclear-powered U.S. Navy submarine became the first vessel to reach the North Pole, crossing right beneath the ice",
+          "question": "What is the USS Nautilus?",
+          "played": false,
+          "dailyDouble": false
+        }
+      ]
+    },
+    {
+      "name": "CHRISTMAS AROUND THE WORLD",
+      "clues": [
+        {
+          "value": 200,
+          "answer": "In the United Kingdom and Canada, December 26, the day after Christmas, is a holiday known by this name",
+          "question": "What is Boxing Day?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
+          "answer": "In Japan, millions of families celebrate Christmas with a pre-ordered dinner bucket from this American fast-food chain",
+          "question": "What is KFC?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "answer": "In Italy, children wait on Epiphany Eve for La Befana, a friendly one of these who flies on a broomstick leaving candy or coal",
+          "question": "What is a witch?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "answer": "In Iceland, naughty kids who leave shoes on the windowsill for the 13 Yule Lads might wake up to find a rotting one of these humble vegetables inside",
+          "question": "What is a potato?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "answer": "In Ukraine, traditional Christmas trees are decorated with shimmering fake versions of these, inspired by a folk tale about a poor widow whose bare tree was covered in them overnight",
+          "question": "What are spider webs?",
+          "played": false,
+          "dailyDouble": false
+        }
+      ]
+    },
+    {
+      "name": "RHYME TIME",
+      "clues": [
+        {
+          "value": 200,
+          "answer": "A greedy party guest who finishes the whole bowl of spiced holiday egg drink",
+          "question": "What is a nog hog?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
+          "answer": "A festive holiday mixer where guests chat over drinks to the sound of sleigh bells",
+          "question": "What is a jingle mingle?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "answer": "A brief breather taken by jolly old St. Nick",
+          "question": "What is a Claus pause?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "answer": "A clueless blunderer celebrating the winter holiday season",
+          "question": "What is a Yule fool?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "answer": "A hilariously bad mistake made while in a super cheerful holiday mood",
+          "question": "What is a jolly folly?",
+          "played": false,
+          "dailyDouble": false
+        }
+      ]
+    },
+    {
+      "name": "POLITICALLY INCORRECT CHRISTMAS",
+      "clues": [
+        {
+          "value": 200,
+          "answer": "Every other reindeer laughed, called him names, and banned him from their games until Santa realized his glow was great for productivity",
+          "question": "Who is Rudolph?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
+          "answer": "Several radio stations pulled this Oscar-winning 1944 Frank Loesser duet from playlists in 2018 over lyrics listeners called too pushy on a winter date",
+          "question": "What is \"Baby, It's Cold Outside\"?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "answer": "Forget a lump of coal: in Alpine folklore, this horned, goat-like anti-Santa shows up in early December to swat misbehaving kids with birch branches",
+          "question": "Who is Krampus?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "answer": "In 1659, this strict religious group outlawed celebrating Christmas in the Massachusetts Bay Colony, fining anyone caught feasting or skipping work five shillings",
+          "question": "Who are the Puritans?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "answer": "This chaotic holiday gift-swap game takes its name from a legend about a king of Siam gifting sacred, ruinously expensive animals to courtiers he disliked",
+          "question": "What is White Elephant?",
+          "played": false,
+          "dailyDouble": false
+        }
+      ]
+    },
+    {
+      "name": "CAROLS & HOLIDAY SONGS",
+      "clues": [
+        {
+          "value": 200,
+          "answer": "In \"The Twelve Days of Christmas,\" the very first gift your true love sends on day one is this",
+          "question": "What is a partridge in a pear tree?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
+          "answer": "Bing Crosby's 1942 recording of this Irving Berlin tune remains the best-selling physical single of all time",
+          "question": "What is \"White Christmas\"?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "answer": "Published in 1857 by James Lord Pierpont as \"The One Horse Open Sleigh,\" this winter classic never once mentions Christmas or Santa",
+          "question": "What is \"Jingle Bells\"?",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "answer": "Written in October 1962 by Noël Regney and Gloria Shayne during the Cuban Missile Crisis, this classic was meant as a plea for peace and ends with the line \"Pray for peace, people everywhere\"",
+          "question": "What is \"Do You Hear What I Hear?\"",
+          "played": false,
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "answer": "Scottish-born choir director John Menzies Macfarlane wrote both the words and music to this Christmas carol in St. George, Utah, in 1869, after it reportedly came to him in a dream",
+          "question": "What is \"Far, Far Away on Judea's Plains\"?",
+          "played": false,
+          "dailyDouble": false
+        }
+      ]
+    }
+  ],
+  "finalJeopardy": {
+    "category": "CHRISTMAS BOTANY",
+    "answer": "Introduced to the U.S. in the 1820s by the first American minister to Mexico, this bright red holiday staple isn't colored by flower petals at all; those scarlet parts are modified leaves",
+    "question": "What is a poinsettia?"
+  }
+}

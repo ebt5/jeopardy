@@ -12,7 +12,7 @@ A host-run Jeopardy!-style game board for family game night. Built with Vite, Re
 - **Daily Double** — Mark any clue in Setup. Daily Double cells look identical on the board until opened; then the host sets a wager.
 - **Final Jeopardy** — Wagers, clue reveal, 60-second countdown, and TV-style lowest-score-first reveal. Includes original synthesized think music (Web Audio), or load your own local audio file (stored in IndexedDB on the host browser only).
 - **Scoring** — Per-player scores on the host screen; phones stay in sync for Final Jeopardy.
-- **Saved & preset boards** — Save / load / delete boards in `localStorage`, download or import JSON. Three built-in presets ship in the bundle (see [Preset boards](#adding-or-editing-preset-boards)).
+- **Saved & preset boards** — Save / load / delete boards in `localStorage`, download or import JSON. Four built-in presets ship in the bundle (see [Preset boards](#adding-or-editing-preset-boards)).
 - **AI clue generation** — Optional: paste your own xAI API key in Setup to generate a full board with Grok (`grok-3-mini`). Everything else works with no key.
 - **Phone buzzers** — Players buzz from their phones over PeerJS / WebRTC. Host is the authority; no game server.
 
@@ -83,6 +83,7 @@ export const PRESET_BOARDS: (SavedBoard & { slug: string })[] = [
   { id: 'preset-family-thanksgiving-2026', slug: 'thanksgiving', ...(familyThanksgiving as Omit<SavedBoard, 'id'>) },
   { id: 'preset-reynolds-family-tg', slug: 'reynolds', ...(reynoldsFamilyTg as Omit<SavedBoard, 'id'>) },
   { id: 'preset-game-night-mix', slug: 'gamenight', ...(gameNightMix as Omit<SavedBoard, 'id'>) },
+  { id: 'preset-christmas-2026', slug: 'christmas', ...(christmas2026 as Omit<SavedBoard, 'id'>) },
 ];
 ```
 
@@ -91,6 +92,7 @@ export const PRESET_BOARDS: (SavedBoard & { slug: string })[] = [
 | Family Thanksgiving 2026 | `?board=thanksgiving` |
 | Reynolds Family TG | `?board=reynolds` |
 | Game Night Mix | `?board=gamenight` |
+| Christmas 2026 | `?board=christmas` |
 
 `App` calls `presetConfigFromUrl` on load; after applying, the `?board=` query is cleared from the address bar.
 
@@ -169,7 +171,7 @@ Use values `200, 400, 600, 800, 1000` (one each per category). Mark exactly one 
 ## Notes for AI agents
 
 - Read the source before changing behavior; this README tracks the code, not aspirations.
-- Prefer small, focused diffs. Don’t rewrite Thanksgiving / Reynolds / Game Night Mix boards unless asked.
+- Prefer small, focused diffs. Don’t rewrite Thanksgiving / Reynolds / Game Night Mix / Christmas 2026 boards unless asked.
 - Preset updates: bump `savedAt` (ISO) when clue content changes so hosts refresh from the bundle.
 - Unit tests: `npm test` (tsx scripts under `src/**/*.test.ts`). Run them before pushing.
 - Optional e2e: `npm run test:e2e:music` and other scripts under `tests/` (need a local Chromium / Chrome).

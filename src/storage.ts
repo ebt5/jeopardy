@@ -1,4 +1,5 @@
 import type { FinalJeopardy, GameConfig, SavedBoard } from './types';
+import christmas2026 from './boards/christmas-2026.json';
 import familyThanksgiving from './boards/family-thanksgiving-2026.json';
 import gameNightMix from './boards/game-night-mix.json';
 import reynoldsFamilyTg from './boards/reynolds-family-tg.json';
@@ -14,6 +15,7 @@ export const PRESET_BOARDS: (SavedBoard & { slug: string })[] = [
   { id: 'preset-family-thanksgiving-2026', slug: 'thanksgiving', ...(familyThanksgiving as Omit<SavedBoard, 'id'>) },
   { id: 'preset-reynolds-family-tg', slug: 'reynolds', ...(reynoldsFamilyTg as Omit<SavedBoard, 'id'>) },
   { id: 'preset-game-night-mix', slug: 'gamenight', ...(gameNightMix as Omit<SavedBoard, 'id'>) },
+  { id: 'preset-christmas-2026', slug: 'christmas', ...(christmas2026 as Omit<SavedBoard, 'id'>) },
 ];
 
 function normalizeFinalJeopardy(raw: unknown): FinalJeopardy {
